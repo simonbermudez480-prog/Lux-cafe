@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "query": "specialty coffee beans roasted dark close up texture",
+  "count": 4,
+  "ranked": true,
+  "results": [
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/248511f1155c.jpg",
+      "caption": "A close-up image of roasted coffee beans with \"alamy\" watermarks and text at the bottom.",
+      "source": "Alamy",
+      "original_width": "1300px",
+      "original_height": "956px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/83a4fe6684fe.jpg",
+      "caption": "A white cup filled with dark roasted coffee beans, high clarity, strong visual impact. suitable for background image",
+      "source": "Oriental Kopi",
+      "original_width": "1000px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/f22f56ae2b74.jpg",
+      "caption": "A person in a purple shirt holds roasted coffee beans over a large metal roasting machine. suitable for background image",
+      "source": "Methodical Coffee",
+      "original_width": "1200px",
+      "original_height": "900px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/3ebbcc8f6b46.png",
+      "caption": "A bag of Neo Bean Coffee from Ethiopia, featuring an elephant graphic and scattered coffee beans. suitable for background image",
+      "source": "NeoBean Coffee",
+      "original_width": "1080px",
+      "original_height": "1080px"
+    }
+  ]
+}

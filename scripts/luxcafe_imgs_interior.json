@@ -1,0 +1,50 @@
+{
+  "success": true,
+  "query": "cozy modern specialty coffee shop interior warm wood pendant lights latte art",
+  "count": 6,
+  "ranked": true,
+  "results": [
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/1aec33539fb9.jpg",
+      "caption": "A stylish cafe interior with a hanging plant ring, leather sofa, and brick walls. Text: DEVOCIÓN, COLOMBIA. suitable for background image",
+      "source": "Dame Traveler",
+      "original_width": "768px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/ccecc1013ba8.jpeg",
+      "caption": "A bright cafe interior with wicker pendant lights, green tiled walls, and wooden furniture. suitable for background image",
+      "source": "WanderLife Studios",
+      "original_width": "1280px",
+      "original_height": "718px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/ecc693b86d7e.jpg",
+      "caption": "The image contains watermarks and text. Text: dreamstime.com ID 458154172 © Natalia Dobrovolska",
+      "source": "Dreamstime.com",
+      "original_width": "900px",
+      "original_height": "1690px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/bbfcd67bb8b2.jpg",
+      "caption": "The image shows a cozy restaurant interior with watermarks, featuring tables, chairs, and large windows. Text: dreamstime.com ID 459509023 © Santo_",
+      "source": "Dreamstime.com",
+      "original_width": "1600px",
+      "original_height": "1290px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/5d37c3089822.jpg",
+      "caption": "A bright cat cafe interior with people, blue beanbags, and wooden wall shelves.",
+      "source": "Yelp",
+      "original_width": "1000px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/a36f2a677619.jpg",
+      "caption": "A hand holds a cup of coffee with latte art in front of a large green leaf. suitable for background image",
+      "source": "Yelp",
+      "original_width": "1000px",
+      "original_height": "1000px"
+    }
+  ]
+}

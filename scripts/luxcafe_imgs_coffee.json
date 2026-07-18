@@ -1,0 +1,50 @@
+{
+  "success": true,
+  "query": "artisan latte art cappuccino coffee cup top view",
+  "count": 6,
+  "ranked": true,
+  "results": [
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/dbd7e8b92f7a.png",
+      "caption": "Hands holding a black cup of coffee with latte art on a wooden surface. suitable for background image",
+      "source": "Dorothy Lane Market",
+      "original_width": "1569px",
+      "original_height": "1500px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/c4b638e52c97.jpg",
+      "caption": "A red cup of coffee with heart-shaped latte art sits on a gray surface surrounded by scattered coffee beans. The image contains watermarks and text: alamy, Image ID: 3E90NF7, www.alamy.com.",
+      "source": "Alamy",
+      "original_width": "1300px",
+      "original_height": "956px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/f8ea05da4470.jpg",
+      "caption": "A white cup of coffee with latte art on a wooden table. suitable for background image",
+      "source": "Mondomulia",
+      "original_width": "1500px",
+      "original_height": "1001px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/b29b04abeb71.jpg",
+      "caption": "Four cups of coffee with different latte art patterns and coffee beans on a wooden table.",
+      "source": "YouTube",
+      "original_width": "1280px",
+      "original_height": "720px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/42e80f0b3e8a.jpg",
+      "caption": "A white cup of coffee with heart-shaped latte art sits on a wooden table by a window. suitable for background image",
+      "source": "Pixabay",
+      "original_width": "964px",
+      "original_height": "1280px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/8ff2a06abbc1.jpg",
+      "caption": "The image contains watermarks. Text: dreamstime.com, ID 354987161 © Ilja Enger Tsizikov.",
+      "source": "Dreamstime.com",
+      "original_width": "1066px",
+      "original_height": "1690px"
+    }
+  ]
+}

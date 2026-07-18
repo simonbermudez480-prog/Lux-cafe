@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "query": "modern minimal cafe storefront exterior dark facade neon sign",
+  "count": 4,
+  "ranked": true,
+  "results": [
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/703066e02706.jpeg",
+      "caption": "A warmly lit coffee stall at night features a mural with the text \"Coffee\", \"Wake up\", and Malayalam script. suitable for background image",
+      "source": "Pexels",
+      "original_width": "3456px",
+      "original_height": "4608px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/a13f257350fb.jpg",
+      "caption": "A glowing white neon sign spelling \"Coffee\" in cursive script on a dark background. Text: Coffee, BARBERA. suitable for background image",
+      "source": "Ubuy Liberia",
+      "original_width": "1000px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/c3ba5595ebbd.jpg",
+      "caption": "The image shows a modern outdoor coffee shop at night with \"M ANCOFFEE\" signage and an Alamy watermark.",
+      "source": "Alamy",
+      "original_width": "976px",
+      "original_height": "1390px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/f88eb191b28d.jpeg",
+      "caption": "A nighttime view of a storefront with \"HOWSS'\" and \"ticket\" signs, featuring a \"HOW?\" graphic on the window. suitable for background image",
+      "source": "Pexels",
+      "original_width": "1125px",
+      "original_height": "750px"
+    }
+  ]
+}
